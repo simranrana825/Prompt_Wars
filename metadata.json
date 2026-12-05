@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA AI",
+  "description": "Learn Beyond Limits — An AI-powered personalized learning, interactive DSA visualization, and coding practice platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
